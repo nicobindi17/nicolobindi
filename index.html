@@ -1,228 +1,48 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
+<html lang="en" data-theme="light"><head><meta charset="utf-8"><link rel="stylesheet" type="text/css" href="./assets/css/resource-1.css">
+
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nicolò Bindi — Product Designer</title>
-<style>
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-Regular.woff2") format("woff2");
-    font-weight: 400;
-    font-style: normal;
-    font-display: swap;
-  }
 
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-RegularItalic.woff2") format("woff2");
-    font-weight: 400;
-    font-style: italic;
-    font-display: swap;
-  }
-
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-Medium.woff2") format("woff2");
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-  }
-
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-MediumItalic.woff2") format("woff2");
-    font-weight: 500;
-    font-style: italic;
-    font-display: swap;
-  }
-
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-Bold.woff2") format("woff2");
-    font-weight: 700;
-    font-style: normal;
-    font-display: swap;
-  }
-
-  @font-face {
-    font-family: "ABC Areal";
-    src: url("WOFF2/ABCAreal-BoldItalic.woff2") format("woff2");
-    font-weight: 700;
-    font-style: italic;
-    font-display: swap;
-  }
-
-  :root {
-    --bg: #1e1e1e;
-    --text: #ffffff;
-    --text-dim: rgba(255, 255, 255, 0.5);
-  }
-
-  [data-theme="light"] {
-    --bg: #f5f5f5;
-    --text: #1e1e1e;
-    --text-dim: rgba(30, 30, 30, 0.5);
-  }
-
-  * {
-    box-sizing: border-box;
-  }
-
-  html, body {
-    margin: 0;
-    padding: 0;
-    min-height: 100%;
-  }
-
-  body {
-    background: var(--bg);
-    color: var(--text);
-    font-family: "ABC Areal", "Arial Narrow", Arial, "Helvetica Neue", Helvetica, sans-serif;
-    transition: background 0.2s ease, color 0.2s ease;
-    min-height: 100vh;
-  }
-
-  .top-grid {
-    display: grid;
-    grid-template-columns: repeat(12, 1fr);
-    grid-template-rows: auto 1fr auto;
-    column-gap: 24px;
-    min-height: 100vh;
-    padding: 32px 24px;
-  }
-
-  .name {
-    grid-column: 1 / span 4;
-    grid-row: 1;
-    font-size: 16px;
-    line-height: 1.2;
-  }
-
-  .intro {
-    grid-column: 5 / span 4;
-    grid-row: 1;
-    font-size: 16px;
-    line-height: 1.4;
-  }
-
-  .intro p {
-    margin: 0 0 16px;
-  }
-
-  .intro p:last-child {
-    margin-bottom: 0;
-  }
-
-  /* First paragraph (Hello! + intro) in full color, the rest dimmed */
-  .intro p + p {
-    color: var(--text-dim);
-  }
-
-  .inline-link {
-    color: inherit;
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-    text-underline-position: from-font;
-  }
-
-  .get-in-touch {
-    font-style: italic;
-  }
-
-  .theme-toggle {
-    grid-column: 5 / span 4;
-    grid-row: 3;
-    align-self: end;
-    justify-self: start;
-    display: flex;
-    align-items: center;
-    gap: 21px;
-  }
-
-  .theme-toggle button {
-    background: none;
-    border: none;
-    padding: 0;
-    font-family: inherit;
-    font-size: 16px;
-    line-height: 1.2;
-    cursor: pointer;
-    color: var(--text-dim);
-    text-decoration: underline;
-    text-decoration-skip-ink: none;
-    text-underline-position: from-font;
-    transition: color 0.2s ease;
-    white-space: nowrap;
-  }
-
-  .theme-toggle button.active {
-    color: var(--text);
-  }
-
-  @media (max-width: 900px) {
-    .top-grid {
-      display: block;
-      min-height: auto;
-    }
-
-    .name {
-      margin-bottom: 24px;
-    }
-
-    .intro {
-      margin-bottom: 40px;
-    }
-
-    .theme-toggle {
-      margin: 0;
-    }
-  }
-
-  @media (max-width: 640px) {
-    .top-grid {
-      padding: 24px;
-    }
-  }
-</style>
 </head>
-<body data-theme="dark">
-  <div class="top-grid">
-    <div class="name">Nicolò Bindi</div>
-
+<body>
+  <main class="bio" aria-label="About Nicolò Bindi">
     <div class="intro">
       <p>
-        Hello!<br>
-        I’m a product designer with 10+ years of experience in shaping digital products and scaling design systems, currently making things at <a href="https://www.frog.co" target="_blank" rel="noopener" class="inline-link">frog</a>, part of Capgemini Invent.
+        Hi there!<br>
+        I’m a lead product designer with<br class="desktop-break">
+        10+ years of experience in shaping digital experiences, currently making things at
+        <a href="https://www.frog.co/" target="_blank" rel="noopener" class="inline-link">frog</a><span class="company">,<br class="desktop-break"> part of Capgemini Invent.</span>
       </p>
       <p>
-        I’m a systems thinker who still cares about craft. My work bridges strategy, experience and visual design, bringing data and AI into how large-scale consumer and enterprise products get built.
+        I’m a systems thinker who cares about craft. My work bridges strategy, experience and visual design, bringing data and AI into how large-scale consumer and enterprise products get built.
       </p>
       <p>
         Beyond work, I love running, from track to mountains, cycling or simply staying outside with my family.
       </p>
       <p>
-        If you want to talk about new design opportunities, technology, or where to run next, just <a href="mailto:nicolobindi.studio@gmail.com" class="inline-link get-in-touch">get in touch</a>.
+        If you want to talk about new<br class="desktop-break">
+        design opportunities, request portfolio and CV, just <a href="mailto:nicolobindi.studio@gmail.com" class="inline-link">get in touch</a>.
       </p>
     </div>
+  </main>
 
-    <div class="theme-toggle">
-      <button type="button" data-theme-choice="dark" class="active">Dark</button>
-      <button type="button" data-theme-choice="light">Light</button>
-    </div>
-  </div>
+  <button class="theme-toggle" type="button" role="switch" aria-label="Light mode" aria-checked="true">
+    <span class="switch-visual" aria-hidden="true">
+      <span class="switch-track"></span>
+      <span class="switch-knob">
+        <img class="knob-dark" src="./assets/30f6d63b864af863.svg" width="109" height="109" alt="" onerror="this.hidden = true">
+        <img class="knob-light" src="./assets/f1da7fd8a810e677.svg" width="109" height="109" alt="" onerror="this.hidden = true">
+      </span>
+    </span>
+  </button>
 
   <script>
-    const body = document.body;
-    const buttons = document.querySelectorAll('.theme-toggle button[data-theme-choice]');
-
-    buttons.forEach((btn) => {
-      btn.addEventListener('click', () => {
-        const choice = btn.getAttribute('data-theme-choice');
-        body.setAttribute('data-theme', choice);
-        buttons.forEach((b) => b.classList.toggle('active', b === btn));
-      });
+    const themeToggle = document.querySelector(".theme-toggle");
+    themeToggle.addEventListener("click", () => {
+      const light = themeToggle.getAttribute("aria-checked") !== "true";
+      document.documentElement.dataset.theme = light ? "light" : "dark";
+      themeToggle.setAttribute("aria-checked", String(light));
     });
   </script>
-</body>
-</html>
+</body></html>
