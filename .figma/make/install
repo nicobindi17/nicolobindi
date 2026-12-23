@@ -1,0 +1,4 @@
+#!/usr/bin/env sh
+set -eu
+# The portfolio is static and has no packages to install.
+command -v python3 >/dev/null
